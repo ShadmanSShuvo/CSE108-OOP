@@ -1,0 +1,3 @@
+public enum MessageType {
+    JOIN, ACQUIRE_LIST, TRANSMIT_ONE, BROADCAST, MESSAGE, LIST
+}
